@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: visionlip
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./out
